@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.98 scan initiated Thu Dec  3 16:31:29 2026 as: nmap -n -Pn -sT -&#45;reason -p 18080,18081 -sV -&#45;version-light -&#45;script http-title -oN /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/04-nse-http-title.nmap -oX /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/04-nse-http-title.xml 127.0.0.1 -->
+<nmaprun scanner="nmap" args="nmap -n -Pn -sT -&#45;reason -p 18080,18081 -sV -&#45;version-light -&#45;script http-title -oN /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/04-nse-http-title.nmap -oX /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/04-nse-http-title.xml 127.0.0.1" start="1796290289" startstr="Thu Dec  3 16:31:29 2026" version="7.98" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="2" services="18080-18081"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796290290" endtime="1796290296"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="18080"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="BaseHTTPServer" version="0.6" extrainfo="Python 3.14.4" method="probed" conf="10"><cpe>cpe:/a:python:python:3.14.4</cpe></service><script id="http-title" output="Nmap Local Lab"><elem key="title">Nmap Local Lab</elem>
+</script></port>
+<port protocol="tcp" portid="18081"><state state="closed" reason="conn-refused" reason_ttl="0"/></port>
+</ports>
+<times srtt="60" rttvar="3763" to="100000"/>
+</host>
+<runstats><finished time="1796290296" timestr="Thu Dec  3 16:31:36 2026" summary="Nmap done at Thu Dec  3 16:31:36 2026; 1 IP address (1 host up) scanned in 6.60 seconds" elapsed="6.60" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

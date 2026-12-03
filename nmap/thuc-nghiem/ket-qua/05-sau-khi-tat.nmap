@@ -1,0 +1,9 @@
+# Nmap 7.98 scan initiated Thu Dec  3 16:31:37 2026 as: nmap -n -Pn -sT --reason -p 18080,18081 -oN /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/05-sau-khi-tat.nmap -oX /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/05-sau-khi-tat.xml 127.0.0.1
+Nmap scan report for 127.0.0.1
+Host is up, received user-set (0.000072s latency).
+
+PORT      STATE  SERVICE REASON
+18080/tcp closed unknown conn-refused
+18081/tcp closed unknown conn-refused
+
+# Nmap done at Thu Dec  3 16:31:37 2026 -- 1 IP address (1 host up) scanned in 0.09 seconds

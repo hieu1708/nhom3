@@ -1,0 +1,10 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-03 16:31 +0700
+Nmap scan report for 127.0.0.1
+Host is up, received user-set (0.000070s latency).
+
+PORT      STATE  SERVICE REASON       VERSION
+18080/tcp open   http    syn-ack      BaseHTTPServer 0.6 (Python 3.14.4)
+18081/tcp closed unknown conn-refused
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 6.45 seconds

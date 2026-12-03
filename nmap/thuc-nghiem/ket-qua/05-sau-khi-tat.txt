@@ -1,0 +1,9 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-03 16:31 +0700
+Nmap scan report for 127.0.0.1
+Host is up, received user-set (0.000072s latency).
+
+PORT      STATE  SERVICE REASON
+18080/tcp closed unknown conn-refused
+18081/tcp closed unknown conn-refused
+
+Nmap done: 1 IP address (1 host up) scanned in 0.09 seconds

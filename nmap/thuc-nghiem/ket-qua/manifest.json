@@ -1,0 +1,68 @@
+{
+  "created_utc": "20261203T093123.137427Z",
+  "target": "127.0.0.1",
+  "platform": "Linux 7.0.0-44-generic",
+  "python": "3.14.4",
+  "nmap_version": "Nmap version 7.98 ( https://nmap.org )\nPlatform: x86_64-pc-linux-gnu\nCompiled with: liblua-5.4.8 openssl-3.5.5 libssh2-1.11.1 libz-1.3.1 libpcre2-10.46 libpcap-1.10.6 nmap-libdnet-1.18.0 ipv6\nCompiled without:\nAvailable nsock engines: epoll poll select\n",
+  "provenance": "Chạy tự động trên máy thực thi script; không phải máy của nhóm sinh viên nếu chưa tự chạy lại.",
+  "cases": [
+    {
+      "id": "01-truoc-khi-bat",
+      "command": "nmap -n -Pn -sT --reason -p 18080,18081 -oN /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/01-truoc-khi-bat.nmap -oX /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/01-truoc-khi-bat.xml 127.0.0.1",
+      "started_utc": "2026-12-03T09:31:23.171565+00:00",
+      "returncode": 0,
+      "ports": {
+        "18080": "closed",
+        "18081": "closed"
+      }
+    },
+    {
+      "id": "02-da-bat-http",
+      "command": "nmap -n -Pn -sT --reason -p 18080,18081 -oN /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/02-da-bat-http.nmap -oX /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/02-da-bat-http.xml 127.0.0.1",
+      "started_utc": "2026-12-03T09:31:23.268168+00:00",
+      "returncode": 0,
+      "ports": {
+        "18080": "open",
+        "18081": "closed"
+      }
+    },
+    {
+      "id": "03-nhan-dien-dich-vu",
+      "command": "nmap -n -Pn -sT --reason -p 18080,18081 -sV --version-light -oN /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/03-nhan-dien-dich-vu.nmap -oX /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/03-nhan-dien-dich-vu.xml 127.0.0.1",
+      "started_utc": "2026-12-03T09:31:23.347199+00:00",
+      "returncode": 0,
+      "ports": {
+        "18080": "open",
+        "18081": "closed"
+      }
+    },
+    {
+      "id": "04-nse-http-title",
+      "command": "nmap -n -Pn -sT --reason -p 18080,18081 -sV --version-light --script http-title -oN /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/04-nse-http-title.nmap -oX /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/04-nse-http-title.xml 127.0.0.1",
+      "started_utc": "2026-12-03T09:31:29.838225+00:00",
+      "returncode": 0,
+      "ports": {
+        "18080": "open",
+        "18081": "closed"
+      }
+    },
+    {
+      "id": "05-sau-khi-tat",
+      "command": "nmap -n -Pn -sT --reason -p 18080,18081 -oN /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/05-sau-khi-tat.nmap -oX /home/lilzieus/Documents/Codex/2026-12-03/c/outputs/nmap-nghien-cuu/thuc-nghiem/ket-qua/lan-chay-20261203T093123.137427Z/05-sau-khi-tat.xml 127.0.0.1",
+      "started_utc": "2026-12-03T09:31:36.931390+00:00",
+      "returncode": 0,
+      "ports": {
+        "18080": "closed",
+        "18081": "closed"
+      }
+    }
+  ],
+  "checks": [
+    "Ban đầu: cả hai cổng closed",
+    "Bật HTTP: 18080 open, 18081 closed",
+    "Nhận diện HTTP bằng probe, không chỉ tra số cổng",
+    "NSE đọc đúng tiêu đề Nmap Local Lab",
+    "Tắt HTTP: cả hai cổng trở lại closed"
+  ],
+  "status": "passed"
+}
