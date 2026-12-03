@@ -1,0 +1,41 @@
+NMAP — DANH SÁCH LỆNH THỰC NGHIỆM
+================================
+Chạy tại thư mục gốc repo. Các lệnh khối thủ công viết cho Bash/Linux/macOS.
+Windows nên dùng py -3 thuc-nghiem/chay-lab.py hoặc điều chỉnh lệnh shell.
+Không chạy tất cả các dòng liên tiếp: có các bước chia terminal và bật/tắt dịch vụ.
+
+A. KIỂM TRA VÀ CHẠY LAB TỰ ĐỘNG
+nmap --version
+python3 --version
+python3 thuc-nghiem/chay-lab.py
+
+B. DEMO THỦ CÔNG (TÁCH KHỎI LAB TỰ ĐỘNG)
+B1. Chuẩn bị thư mục riêng; mkdir không dùng -p để tránh dùng lại/ghi đè lần cũ.
+mkdir thuc-nghiem/ket-qua/thu-cong
+mkdir thuc-nghiem/ket-qua/thu-cong/web
+printf '%s
+' '<!doctype html><title>Nmap Local Lab</title><p>Local HTTP experiment</p>' > thuc-nghiem/ket-qua/thu-cong/web/index.html
+
+B2. Trước khi bật HTTP, quét baseline từ terminal A.
+nmap -n -Pn -sT --reason -p 18080,18081 -oN thuc-nghiem/ket-qua/thu-cong/01-truoc.nmap -oX thuc-nghiem/ket-qua/thu-cong/01-truoc.xml 127.0.0.1
+Nếu có cổng open ngoài dự kiến, dừng để kiểm tra dịch vụ đang dùng cổng.
+
+B3. Tại terminal B, mở HTTP. Giữ terminal này hoạt động.
+python3 -m http.server 18080 --bind 127.0.0.1 --directory thuc-nghiem/ket-qua/thu-cong/web
+
+B4. Tại terminal A, quét trạng thái.
+nmap -n -Pn -sT --reason -p 18080,18081 -oN thuc-nghiem/ket-qua/thu-cong/02-bat.nmap -oX thuc-nghiem/ket-qua/thu-cong/02-bat.xml 127.0.0.1
+
+B5. Tại terminal A, nhận diện dịch vụ.
+nmap -n -Pn -sT --reason -p 18080,18081 -sV --version-light -oN thuc-nghiem/ket-qua/thu-cong/03-dich-vu.nmap -oX thuc-nghiem/ket-qua/thu-cong/03-dich-vu.xml 127.0.0.1
+
+B6. Tại terminal A, lấy tiêu đề HTTP.
+nmap -n -Pn -sT --reason -p 18080,18081 -sV --version-light --script http-title -oN thuc-nghiem/ket-qua/thu-cong/04-nse.nmap -oX thuc-nghiem/ket-qua/thu-cong/04-nse.xml 127.0.0.1
+
+B7. Quay lại terminal B, nhấn Ctrl+C để tắt đúng HTTP server vừa mở.
+
+B8. Tại terminal A, quét lại sau khi tắt.
+nmap -n -Pn -sT --reason -p 18080,18081 -oN thuc-nghiem/ket-qua/thu-cong/05-tat.nmap -oX thuc-nghiem/ket-qua/thu-cong/05-tat.xml 127.0.0.1
+
+Các lệnh mở rộng hai máy chưa được chạy nằm trong mo-rong-hai-may.md.
+Không thay 127.0.0.1 bằng hệ thống chưa được phép kiểm thử.
