@@ -22,8 +22,6 @@ Bộ ZIP chứa tài liệu nghiên cứu, chương trình tái hiện lab và k
 nmap-nghien-cuu/
 ├── README.md
 ├── TAI-LIEU-THAM-KHAO.md
-├── nguon-ma.json
-├── SHA256SUMS.txt
 ├── nghien-cuu/
 │   ├── tong-quan.md
 │   ├── thanh-phan.md
