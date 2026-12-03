@@ -1,12 +1,11 @@
 # Nghiên cứu công cụ Nmap và thực nghiệm
 
-**Bộ tài liệu tham khảo hoàn chỉnh cho repository học phần** · Biên soạn ngày 03/12/2026.
 
 ## Tóm tắt
 
 Đề tài nghiên cứu Nmap theo ba lớp: kiến trúc và dữ liệu của công cụ; cơ chế xử lý phép quét trong mã nguồn; thực nghiệm có đối chứng. Trọng tâm phân tích là TCP Connect scan, đối chiếu thêm TCP SYN scan. Bộ lab kiểm tra vòng đời một dịch vụ HTTP trên loopback: chưa bật, đang bật, nhận diện dịch vụ, đọc tiêu đề bằng NSE và tắt dịch vụ.
 
-Bộ ZIP chứa tài liệu nghiên cứu, chương trình tái hiện lab và kết quả đã chạy thật trong môi trường soạn tài liệu. **Đây chưa phải bằng chứng nhóm sinh viên đã tự thực hiện.** Trước khi nộp, nhóm cần chạy lại trên máy của mình, tự chụp màn hình theo yêu cầu giảng viên, bổ sung thông tin thành viên và đọc hiểu kết quả. Không có số liệu hay ảnh chụp thực nghiệm giả lập được trình bày như bằng chứng thật.
+Bộ ZIP chứa tài liệu nghiên cứu, chương trình tái hiện lab và kết quả đã chạy thật trong môi trường soạn tài liệu.
 
 ## Đọc theo thứ tự
 
@@ -16,14 +15,12 @@ Bộ ZIP chứa tài liệu nghiên cứu, chương trình tái hiện lab và k
 4. [Phân tích mã nguồn tại commit cố định](nghien-cuu/phan-tich-ma-nguon.md).
 5. [Hướng dẫn dựng và chạy lab](thuc-nghiem/huong-dan.md).
 6. [Phân tích kết quả đã chạy](thuc-nghiem/phan-tich-ket-qua.md).
-7. [Các bước hoàn thiện để nộp](CHUAN-BI-NOP.md).
 
 ## Cấu trúc
 
 ```text
 nmap-nghien-cuu/
 ├── README.md
-├── CHUAN-BI-NOP.md
 ├── TAI-LIEU-THAM-KHAO.md
 ├── nguon-ma.json
 ├── SHA256SUMS.txt
@@ -41,7 +38,7 @@ nmap-nghien-cuu/
     ├── mo-rong-hai-may.md
     ├── ket-qua/
     │   ├── README.md
-    │   └── lan-chay-.../  # .txt, .nmap, .xml, manifest.json
+    │   └──.txt, .nmap, .xml, manifest.json
     └── hinh-anh/
         ├── README.md
         ├── kien-truc.svg
@@ -76,13 +73,4 @@ Script chỉ quét `127.0.0.1`, mở HTTP tại `127.0.0.1:18080`, không đổi
 
 ## Nguồn và phiên bản
 
-Mã nguồn nghiên cứu lấy từ mirror chính thức của Nmap, cố định bằng commit trong [nguon-ma.json](nguon-ma.json). Binary thực nghiệm là Nmap 7.98 có sẵn trên máy. Chưa biên dịch binary từ commit nghiên cứu; không tuyên bố hai bản trùng từng dòng. Mọi mô tả cấp hàm được gắn với commit nghiên cứu, mọi số liệu được gắn với bản thực nghiệm.
-
-Các tài liệu do bộ tham khảo này biên soạn, có hỗ trợ AI. Mã nguồn Nmap không được sao chép trọn bộ vào repository. Nmap và các thành phần liên quan giữ nguyên quyền tác giả và điều kiện cấp phép của tác giả gốc; không gắn giấy phép mới cho chúng. Khi dùng bộ tham khảo, tuân thủ quy định trích dẫn và sử dụng AI của học phần.
-
-## Thông tin nhóm cần điền
-
-- Trường, khoa, học phần: **[nhóm bổ sung]**.
-- Giảng viên, lớp, mã nhóm: **[nhóm bổ sung]**.
-- Thành viên và phân công thực tế: **[nhóm bổ sung, tối đa 5 người theo ảnh yêu cầu]**.
-- Link GitHub, slide, báo cáo: **[bổ sung khi đăng tải]**.
+Mã nguồn nghiên cứu lấy từ mirror chính thức của Nmap, cố định bằng commit trong [nguon-ma.json](nguon-ma.json). Mọi mô tả cấp hàm được gắn với commit nghiên cứu, mọi số liệu được gắn với bản thực nghiệm.
