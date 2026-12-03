@@ -20,5 +20,3 @@ Nguồn chính thức được kiểm tra ngày 03/12/2026. Các trang online c�
 16. Nmap Project. [Windows installation](https://nmap.org/book/inst-windows.html).
 17. Nmap Project. [macOS installation](https://nmap.org/book/inst-macosx.html).
 18. Nmap Project. [Mã nguồn tại commit d9965ad9db62968ff7ae4c932d29376b8af4e4b4](https://github.com/nmap/nmap/tree/d9965ad9db62968ff7ae4c932d29376b8af4e4b4).
-
-Liên kết cụ thể tới file/hàm đặt trong chương phân tích mã nguồn. Bài diễn giải bằng lời của bộ tài liệu, không sao chép nguyên chương sách. Không áp dụng nhận xét một phiên bản cho mọi phiên bản.
